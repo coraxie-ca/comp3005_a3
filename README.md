@@ -1,5 +1,8 @@
 # COMP 3005 A3 Q1
 
+Video Demonstration
+- [Watch the demo video](https://youtu.be/Qz3aRxI09yQ)
+
 Prerequisites
 - Python 3
 - PostgreSQL server installed and running
@@ -27,5 +30,5 @@ Connection notes
 
 Run the script
 ```bash
-python3 crud.py
+python crud.py
 ```

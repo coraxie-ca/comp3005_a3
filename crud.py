@@ -35,14 +35,11 @@ def main():
 
             getAllStudents(cur)
 
-            # addStudent(cur, 'Cora', 'Xie', 'unknown', '2022-12-22')
-            # getAllStudents(cur)
+            addStudent(cur, 'Cora', 'Xie', 'unknown', '2022-12-22')
+            updateStudentEmail(cur, 4, 'coraxie@cmail.carleton.ca')
+            deleteStudent(cur, 4)
 
-            # updateStudentEmail(cur, 4, 'coraxie@cmail.carleton.ca')
-            # getAllStudents(cur)
-
-            # deleteStudent(cur, 4)
-            # getAllStudents(cur)
+            getAllStudents(cur)
 
             # Make the changes to the database persistent
             conn.commit()
